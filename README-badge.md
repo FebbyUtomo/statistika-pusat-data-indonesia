@@ -1,0 +1,29 @@
+# Statistika — Pusat Data Indonesia
+
+[![make.fun](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/FebbyUtomo/statistika-pusat-data-indonesia/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/FebbyUtomo/statistika-pusat-data-indonesia/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+
+Situs statistik nasional Indonesia — data resmi BPS, berjalan offline dari file statis, di desktop maupun HP. Entri untuk [Make the best national statistics site](https://make.fun/bounty/best-national-statistics-site-20261126-0539) di make.fun.
+
+## Isi
+
+- **Beranda** — 6 kartu angka utama (penduduk, PDB, inflasi, pengangguran, kemiskinan, IPM) + grafik PDB.
+- **Penduduk** — proyeksi penduduk 2015–2025 dan 5 provinsi terpadat.
+- **Ekonomi** — pertumbuhan PDB, PDB nominal dan per kapita, struktur PDB 2024 menurut 17 lapangan usaha.
+- **Harga & Inflasi** — inflasi tahun kalender 2021–2025.
+- **Ketenagakerjaan** — TPT dan jumlah penganggur (Sakernas).
+- **Kemiskinan** — penduduk miskin, kemiskinan ekstrem, gini, IPM.
+- **Sumber Data** — semua angka bersumber dari BPS dengan tahun dan nomor rilis.
+
+## Data
+
+Seluruh angka dari Badan Pusat Statistik (BPS). Struktur PDB 2024 memakai BPS, Berita Resmi Statistik No. 17/02/Th. XXVIII, 5 Februari 2025 (Tabel 1, ADHB).
+
+## Menjalankan
+
+Buka `app/index.html` di browser — tanpa build step, tanpa jaringan. Atau jalankan `node serve.mjs` lalu buka http://localhost:8080.
+
+## Lisensi
+
+MIT
