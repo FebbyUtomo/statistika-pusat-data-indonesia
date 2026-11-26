@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Statistika — Pusat Data Indonesia (BPS)</title>
+  <meta name="description" content="Angka resmi Indonesia dari BPS: penduduk 281,6 juta, PDB Rp22.139 triliun, inflasi, pengangguran, dan kemiskinan — grafik interaktif dengan sumber yang jelas di setiap angka.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231e40af'/%3E%3Ctext x='32' y='45' font-size='36' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-mark" aria-hidden="true">S</div>
+      <div>
+        <div class="brand-name">Statistika<em>.</em></div>
+        <div class="brand-tag">Pusat Data Indonesia — angka resmi BPS, dijelaskan dengan jujur</div>
+      </div>
+      <div class="spacer"></div>
+      <span class="updated-badge">Data terakhir: November 2026</span>
+    </div>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="#/" data-page="">Beranda</a>
+      <a href="#/penduduk" data-page="penduduk">Penduduk</a>
+      <a href="#/ekonomi" data-page="ekonomi">Ekonomi</a>
+      <a href="#/harga" data-page="harga">Harga &amp; Inflasi</a>
+      <a href="#/kerja" data-page="kerja">Ketenagakerjaan</a>
+      <a href="#/miskin" data-page="miskin">Kemiskinan</a>
+      <a href="#/sumber" data-page="sumber">Sumber Data</a>
+    </nav>
+  </header>
+
+  <main id="app" aria-live="polite"></main>
+
+  <footer class="site-foot">
+    <nav aria-label="Navigasi bawah">
+      <a href="#/penduduk">Penduduk</a>
+      <a href="#/ekonomi">Ekonomi</a>
+      <a href="#/harga">Harga &amp; Inflasi</a>
+      <a href="#/kerja">Ketenagakerjaan</a>
+      <a href="#/miskin">Kemiskinan</a>
+      <a href="#/sumber">Sumber Data</a>
+    </nav>
+    <p>Statistika adalah proyek independen, bukan situs resmi Badan Pusat Statistik.
+    Semua angka dikutip dari publikasi resmi BPS (bps.go.id); setiap halaman
+    mencantumkan sumber dan tahun datanya. Situs ini bekerja sepenuhnya
+    luring — tanpa jaringan, tanpa pelacak.</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
