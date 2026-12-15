@@ -31,7 +31,7 @@ Seluruh angka dari Badan Pusat Statistik (BPS). Struktur PDB 2024 memakai BPS, B
 
 ## Menjalankan
 
-Buka `app/index.html` di browser — tanpa build step, tanpa jaringan. Atau jalankan `node serve.mjs` lalu buka http://localhost:8080.
+Jalankan `node serve.mjs` lalu buka http://localhost:8080 — tanpa build step, tanpa jaringan keluar. (Membuka `app/index.html` langsung dari file bisa diblokir browser karena ES module; server lokal kecil ini jalan keluarnya. Alternatif: `python3 -m http.server -d app 8080`.)
 
 ## Lisensi
 
