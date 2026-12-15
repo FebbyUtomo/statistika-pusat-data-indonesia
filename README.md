@@ -1,5 +1,14 @@
 # Statistika — Pusat Data Indonesia
 
+**Indonesia's national statistics, offline-first.** A dependency-free static site presenting official BPS (Statistics Indonesia) data — population, GDP, inflation, employment, poverty and HDI — that runs entirely from local files, on desktop and mobile, with no build step and no network calls. Every figure cites its BPS release number and year, so the data can be audited back to the source.
+
+Maintained by [@FebbyUtomo](https://github.com/FebbyUtomo). Issues and pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+![Beranda](screenshots/1-beranda.jpg)
+
+---
+
+
 [![make.fun](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
 [![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/FebbyUtomo/statistika-pusat-data-indonesia/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
 [![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/FebbyUtomo/statistika-pusat-data-indonesia/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
