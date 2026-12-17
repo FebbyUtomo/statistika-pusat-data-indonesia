@@ -93,6 +93,7 @@ main {
   max-width: 1080px;
   margin: 0 auto;
   padding: 28px 20px 40px;
+  min-height: 70vh;
 }
 main > section, main > div { margin-bottom: 22px; }
 
